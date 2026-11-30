@@ -2,6 +2,8 @@
 
 Живые обои для macOS и Windows: ASCII-чёрная дыра, которая слушает музыку.
 
+![blackhole wallpaper на рабочем столе](screenshot.webp)
+
 Здесь только готовые сборки. Скачайте последнюю версию в разделе **[Releases](../../releases/latest)**:
 
 - **Windows 10/11** — `blackhole-wallpaper-<версия>-setup.exe`
